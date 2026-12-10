@@ -159,7 +159,7 @@ export const AIHelpdesk: React.FC<AIHelpdeskProps> = ({ onCreateTicketClick }) =
               </span>
             </div>
             <p className="text-[11px] text-slate-300">
-              Interactive support agent powered by our verified knowledge base
+              Interactive support agent powered by TechnoResolve
             </p>
           </div>
         </div>
