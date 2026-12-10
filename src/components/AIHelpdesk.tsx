@@ -43,7 +43,7 @@ export const AIHelpdesk: React.FC<AIHelpdeskProps> = ({ onCreateTicketClick }) =
     'How do I reset my password?',
     'My Wi-Fi keeps disconnecting',
     'How to connect to the corporate VPN',
-    'Request a software license',
+    'How to request a software license',
   ];
 
   const handleSend = async (userQuery?: string) => {
@@ -88,7 +88,7 @@ export const AIHelpdesk: React.FC<AIHelpdeskProps> = ({ onCreateTicketClick }) =
       let suggestedAction: Message['suggestedAction'] | undefined = undefined;
 
       if (/password|passcode|reset|forgot|login|cred/i.test(lower)) {
-        answer = "To reset your password:\n1. Navigate to the login page and click 'Forgot password'.\n2. Follow the secure email verification link to create a new passphrase.\n3. If your account is locked out by Okta/SSO, an administrator can unlock it directly from the Admin Center or you can submit an Access Management ticket.";
+        answer = "To reset your password:\n1. Navigate to the login page and click 'Forgot password'.\n2. Follow the secure email verification link to create a new password.\n3. If your account is locked out by Okta/SSO, an administrator can unlock it directly from the Admin Center or you can submit an Access Management ticket.";
         category = 'access';
         suggestedAction = { type: 'create_ticket', category: 'access', title: 'Password Reset / Account Unlock' };
       } else if (/wifi|wi-fi|wireless|drop|disconnect|internet/i.test(lower)) {
